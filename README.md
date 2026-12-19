@@ -24,6 +24,7 @@ transform it into actionable meaningful insights
 - Project 1 – Customer Churn Analysis
 - Project 2 – HR Analytics
 - Project 3 – Sales Performance Analysis
+- Project 4 - Financial Risk Analytics
 
 ## 🤝 Connect With Me
 
