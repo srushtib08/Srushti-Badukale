@@ -28,5 +28,5 @@ transform it into actionable meaningful insights
 ## 🤝 Connect With Me
 
 - LinkedIn: www.linkedin.com/in/srushti-badukale-15941720a
-- Portfolio: https://ai.studio/apps/08f7f63d-8628-468d-9a39-877350f56db3
+- Portfolio: https://my-portfolio-liart-theta-70.vercel.app/
 - Email: srushtibadukaleworks@gmail.com
