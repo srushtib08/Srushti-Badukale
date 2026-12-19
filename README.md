@@ -21,9 +21,9 @@ transform it into actionable meaningful insights
 
 ## 🚀 Featured Projects
 
-- Project 1 – Financial Risk Analysis
+- Project 1 – Customer Churn Analysis
 - Project 2 – HR Analytics
-- Project 3 – Sales & Performance Analysis
+- Project 3 – Sales Performance Analysis
 
 ## 🤝 Connect With Me
 
